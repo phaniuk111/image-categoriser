@@ -1,0 +1,4 @@
+pandas==2.2.3
+psycopg[binary]==3.3.9
+openpyxl==3.1.5
+pytest
